@@ -6,7 +6,7 @@ function Home() {
   return (
     <>
       <section className="home-hero2">
-        <div className="home-hero2-left">
+        <div className="home-hero2-left mt-3 mt-lg-0">
           <h1 className="home-title mb-4">Full-Stack Developer</h1>
 
           <p className="home-tagline mb-4">

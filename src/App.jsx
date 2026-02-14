@@ -34,9 +34,9 @@ function App() {
               <Route path="/education" element={<Education />} />
               <Route path="/about" element={<About />} />
               <Route path="/resume" element={<Resume />} />
-              <Route path="/SpendWiseDetails" element={<SpendWiseDetails />} />
-              <Route path="/MallocDetails" element={<MallocDetails />} />
-              <Route path="/BleatBookDetails" element={<BleatBookDetails />} />
+              <Route path="/spendwise-details" element={<SpendWiseDetails />} />
+              <Route path="/malloc-details" element={<MallocDetails />} />
+              <Route path="/bleatbook-details" element={<BleatBookDetails />} />
             </Routes>
           </div>
         </main>

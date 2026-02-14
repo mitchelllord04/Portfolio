@@ -20,13 +20,13 @@ function Projects() {
             <a
               className="btn btn-outline-light btn-sm"
               target="_blank"
-              href="https://github.com/mitchelllord04/BleatBook"
+              href="https://github.com/mitchelllord04/BleatBook.git"
             >
               GitHub
             </a>
             <a
               className="btn btn-outline-light btn-sm"
-              href="/BleatBookDetails"
+              href="/bleatbook-details"
             >
               Details
             </a>
@@ -54,7 +54,7 @@ function Projects() {
             >
               GitHub
             </a>
-            <a className="btn btn-outline-light btn-sm" href="/MallocDetails">
+            <a className="btn btn-outline-light btn-sm" href="/malloc-details">
               Details
             </a>
           </div>
@@ -87,7 +87,7 @@ function Projects() {
             </a>
             <a
               className="btn btn-outline-light btn-sm"
-              href="/SpendWiseDetails"
+              href="/spendwise-details"
             >
               Details
             </a>
