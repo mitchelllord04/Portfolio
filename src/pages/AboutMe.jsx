@@ -1,4 +1,3 @@
-import me from "../assets/me.jpeg";
 import me2 from "../assets/me2.jpeg";
 
 function AboutMe() {

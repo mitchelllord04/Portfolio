@@ -1,11 +1,15 @@
 .nav a {
   color: white;
+  margin-left: 1.4rem;
 }
 
 .nav a:hover {
   color: white;
   opacity: 80%;
-  text-decoration: underline;
+}
+
+.active {
+  color: white !important;
 }
 
 .gt .accordion-button {

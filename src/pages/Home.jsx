@@ -7,16 +7,14 @@ function Home() {
     <>
       <section className="home-hero2">
         <div className="home-hero2-left">
-          <h1 className="home-title">
-            Hi, I’m <span className="home-accent">Mitchell</span>.
-          </h1>
+          <h1 className="home-title mb-4">Full-Stack Developer</h1>
 
-          <p className="home-tagline">
+          <p className="home-tagline mb-4">
             Georgia Tech CS • AI + Interactive Media • Building polished,
             real-world apps.
           </p>
 
-          <div className="home-pills">
+          <div className="home-pills mb-4">
             <span className="home-pill">AI</span>
             <span className="home-pill">Web Dev</span>
             <span className="home-pill">UI/UX</span>
@@ -25,8 +23,8 @@ function Home() {
           </div>
 
           <div className="home-actions">
-            <Link className="btn btn-light" to="/projects">
-              View Projects
+            <Link className="btn btn-outline-light" to="/projects">
+              Projects
             </Link>
             <Link className="btn btn-outline-light" to="/about">
               About Me
@@ -41,7 +39,7 @@ function Home() {
           <div className="home-photo-card">
             <img src={me} alt="Mitchell" className="home-photo" />
             <div className="home-photo-caption">
-              Full-stack projects • Systems work • Clean UI
+              Full-stack projects • Web development • Clean UI
             </div>
           </div>
         </div>

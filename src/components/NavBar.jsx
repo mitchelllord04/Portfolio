@@ -2,33 +2,58 @@ import { NavLink } from "react-router-dom";
 
 function NavBar() {
   return (
-    <ul className="nav">
+    <ul className="nav nav-underline">
       <li className="nav-item">
-        <NavLink className="nav-link" to="/">
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            isActive ? "nav-link active" : "nav-link"
+          }
+        >
           Home
         </NavLink>
       </li>
 
       <li className="nav-item">
-        <NavLink className="nav-link" to="/projects">
+        <NavLink
+          to="/projects"
+          className={({ isActive }) =>
+            isActive ? "nav-link active" : "nav-link"
+          }
+        >
           Projects
         </NavLink>
       </li>
 
       <li className="nav-item">
-        <NavLink className="nav-link" to="/education">
+        <NavLink
+          to="/education"
+          className={({ isActive }) =>
+            isActive ? "nav-link active" : "nav-link"
+          }
+        >
           Education
         </NavLink>
       </li>
 
       <li className="nav-item">
-        <NavLink className="nav-link" to="/about">
+        <NavLink
+          to="/about"
+          className={({ isActive }) =>
+            isActive ? "nav-link active" : "nav-link"
+          }
+        >
           About
         </NavLink>
       </li>
 
       <li className="nav-item">
-        <NavLink className="nav-link" to="/resume">
+        <NavLink
+          to="/resume"
+          className={({ isActive }) =>
+            isActive ? "nav-link active" : "nav-link"
+          }
+        >
           Resume
         </NavLink>
       </li>

@@ -68,7 +68,7 @@ export default function FeaturedProjectsCarousel() {
         speed={1000}
         loop
         autoplay={{
-          delay: 3500,
+          delay: 2800,
           disableOnInteraction: false,
           pauseOnMouseEnter: true,
         }}
